@@ -1,0 +1,42 @@
+import * as THREE from "three";
+
+const scene = new THREE.Scene();
+
+const camera = new
+THREE.PerspectiveCamera(
+75.
+Window.innerWidth/window.innerHeight,
+0.1.
+1000
+);
+
+const renderer = new
+THREE.WebGLRenderer();
+renderer.setSize(window.inner Width,window.in
+nerHeight);
+
+document.body.appendChild(renderer.domElem
+ent);
+
+const geometry = new
+THREE.BoxGeometry();
+const material = new
+THREE.MeshStandardMaterial([
+color:0x2FE6FF,
+metalness:1,
+roughness:0.2
+]);
+
+const cube = new
+THREE.Mesh(geometry.Material);
+scene.add(cube);
+
+camera.Position.z = 5;
+
+function animate(){
+request.AnimationFrame(animate);
+cube.rotation.y += 0.01;
+renderer.render(scene,camera);
+}
+
+animate();
