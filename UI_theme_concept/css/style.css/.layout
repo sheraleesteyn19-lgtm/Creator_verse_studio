@@ -31,3 +31,12 @@ box-shadow:
 0 0 15px rgba(47,230,255,4);
 } 
 
+.studio-bg{
+background: url("neon-studio.jpg");
+background-size: cover;
+}
+
+.video-filter{
+filter: contrast(1.2) saturate(1.5)
+brightness(1.1);
+}
