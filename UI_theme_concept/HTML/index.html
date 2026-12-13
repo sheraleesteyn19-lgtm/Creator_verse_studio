@@ -1,2 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Creator Verse Studio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="THREE.js" href="https://cdn/three.js.com">
+</head>
+<body>
 
-<video id="camera" autoplay playsinline></video>
+<div id="app">
+
+  <aside class="sidebar">
+    <h1>CreatorVerseStudio</h1>
+
+    <button onclick="navigate('dashboard')">Dashboard</button>
+    <button onclick="navigate('record')">Recording Studio</button>
+    <button onclick="navigate('scripts')">Script Portal</button>
+  </aside>
+
+  <main id="main-content">
+    <h2>Welcome to CreatorVerse Studio</h2>
+    <button onclick="startRecording()">🎬 Start Recording</button>
+  
+  <video id="camera" autoplay playsinline></video>
+  </main>
+
+</div>
+
+<script src="app.js"></script>
+  
+</body>
+</html>
