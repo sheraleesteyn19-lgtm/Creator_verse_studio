@@ -29,6 +29,15 @@ if (!checkTrial()) {
   lockApp();
 }
 
+function unlockApp(code) {
+  if (code === "CREATORVERSE2026") {
+    localStorage.setItem("premium", true);
+    alert("Unlocked!");
+  } else {
+    alert("Invalid Code");
+  }
+}
+
 function navigate(page) {
   const main = document.getElementById("main-content");
 
