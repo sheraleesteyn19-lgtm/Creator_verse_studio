@@ -56,3 +56,84 @@ const video =
 document.querySelector("#camera");
 video.srcObject = videoStream;
 }
+
+// audio effects using web audio API //
+
+const audioContext = newAudioContext();
+
+const source =
+audioContext.createMediaStreamSource(audio
+Stream);
+
+const gain = audioContext.createGain();
+gain.gain.value = 1.2;
+
+source.connect(gain);
+gain.connect(audioContext.destination);
+
+function startRecording() {
+MediaRecorder.start();
+}
+
+function stopRecording() {
+MediaRecorder.stop();
+}
+
+function downloadRecording(blob) {
+const url = URL.createObjectURL(blob);
+
+const a = document.createElement("a");
+a.href = url;
+a.dowmload = "CreatorVerse-recording.webm";
+
+a.click();
+}
+
+import 'package:flutter/material.dart';
+
+void main() {
+runApp(Creator Verse());
+}
+
+class Creator Verse extends Stateless Widget {
+@override
+Widget build(Build Context context) {
+return MaterialApp(
+title:'Creator Verse',
+theme:Themedata.dark(),
+home:Dashboard(),
+);
+}
+}
+
+class Dashboard extends Stateless Widget {
+@override
+Widget build(Build Context context) {
+return Scaffold(
+appBar: AppBar(title:
+Text("Creator Verse")),
+body: Gridview.count(
+crossAxisCount:2, 
+children: [
+HubTile("Recording Studio"),
+HubTile("Script Portal"),
+HubTile("Practice Room"),
+HubTile("DJ Booth"),
+],
+),
+);
+}
+}
+
+class HubTile extends Stateless Widget {
+final String title;
+
+HubTile(this title);
+
+@override
+Widget build(Build Context context) {
+return Card(
+child: Center(child: Text(title)),
+);
+}
+}
