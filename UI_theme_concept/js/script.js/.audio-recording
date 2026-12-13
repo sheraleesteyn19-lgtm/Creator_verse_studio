@@ -1,3 +1,5 @@
+// audio-recording //
+
 navigator.mediaDevices.getUserMedia({ audio:
 true})
 MediaRecorder
@@ -7,3 +9,34 @@ video: true,
 audio: true
 })
 
+// Basic audio capture //
+
+let audioStream;
+let mediaRecorder;
+let audioChunks = [];
+
+async function startAudio() {
+audioStream = await
+navigator.mediaDevices.getUserMedia({audio:
+true});
+
+mediaRecorder = new
+MediaRecorder(audioStream);
+
+mediaRecorder.ondataavailable = e => {
+audioChunks.push(e.data);
+};
+
+mediaRecorder.start();
+}
+
+function stopAudio() {
+mediaRecorder.stop();
+
+mediaRecorder.onstop = () => {
+const audioBlob = new Blob(audioChunks, 
+{ type: "audio/webm"});
+const audioURL =
+URL.createObjectURL(audioBlob);
+};
+} 
