@@ -1,0 +1,40 @@
+import React from "react";
+import"./CreatorVerse.css";
+
+function CreatorVerse(){
+  return (
+    <div className="app">
+
+    <aside className="sidebar">
+    <h1>Creator Verse</h1>
+
+    <nav>
+    <button>Recording Studio</button>
+    <button>Script Portal</button>
+    <button>Practice Room</button>
+    <button>Rehearsal Room</button>
+    <button>Effects Lounge</button>
+    <button>DJ Booth</button>
+    <button>Profile Suite</button>
+    </nav>
+    </aside>
+
+    <main className="dashboard">
+
+    <div className="hub">Song Scripts</div>
+    <div className="hub">Recording Studio</div>
+    <div className="hub">Practice Room</div>
+    <div className="hub">Rehearsal Room</div>
+    <div className="hub">Effects Lounge</div>
+    <div className="hub">DJ Booth</div>
+    <div className="hub">Profile Suite</div>
+    </nav>
+    </aside>
+
+    </main>
+
+    </div>
+  );
+}
+
+export default CreatorVerse;
