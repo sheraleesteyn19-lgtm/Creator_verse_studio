@@ -1,0 +1,13 @@
+function Sidebar() {
+return (
+<aside className="sidebar">
+<h1>Creator Verse</h1>
+<nav>
+<button>Recording</button>
+<button>Scripts</button>
+<button>Practice</button>
+<button>DJ Booth</button>
+</nav>
+</aside>
+)
+}
