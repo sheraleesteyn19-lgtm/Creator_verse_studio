@@ -1,0 +1,33 @@
+.app{
+display: flex;
+height: 100vh;
+background: #0F0F14;
+color: white;
+font-family: Orbitron;
+}
+
+.sidebar{
+width: 260px;
+background: #1E1F26;
+padding: 20px;
+}
+
+.dashboard{
+flex: 1;
+display-grid;
+
+grid-template-columns: repeat(3.1fr);
+gap: 25px;
+padding: 40px;
+}
+
+.bub{
+background: #2A2C35;
+border-radius: 18px;
+padding: 30px;
+
+box-shadow: 
+0 10px 30px rgba(0,0,0,6), 
+0 0 15px rgba(47,230,255,4);
+} 
+
