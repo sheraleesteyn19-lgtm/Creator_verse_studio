@@ -44,3 +44,30 @@ if(!checkTrial()) {
 
 window.open("YOUR_PAYMENT_LINK");
  }
+
+// app window //
+
+const { app, Browser Window } =
+required("electron");
+const path = require("path");
+
+function create Window() {
+const win = new Browser Window({
+  width: 1200,
+  height: 800,
+  webPreferences: {
+    preload: path.join(__dirname,
+                       "preload.js")
+  }
+});
+
+win.loadFile("render/index.html");
+}
+
+app.whenReady().then(create Window);
+
+const { contextBridge } = require("electron");
+
+contextBridge.exposeInMainWorld("api", {
+  version: "1.0.0"
+}):
