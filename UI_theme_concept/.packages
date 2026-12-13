@@ -1,3 +1,5 @@
 // install Electron //
 npm in it-y
 npm install electron
+
+npm start
