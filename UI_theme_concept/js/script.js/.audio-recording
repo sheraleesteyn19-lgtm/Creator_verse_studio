@@ -1,0 +1,9 @@
+navigator.mediaDevices.getUserMedia({ audio:
+true})
+MediaRecorder
+
+navigator.mediaDevices.getUserMedia({
+video: true,
+audio: true
+})
+
