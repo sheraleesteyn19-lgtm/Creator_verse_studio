@@ -40,3 +40,47 @@ background-size: cover;
 filter: contrast(1.2) saturate(1.5)
 brightness(1.1);
 }
+
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0F0F14;
+  color: white;
+}
+
+#app {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 220px;
+  background: #1E1F26;
+  padding: 20px;
+}
+
+button {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+
+  background: linear-gradient(
+    145deg,
+    #f1f1f1,
+    #bdbdbd,
+    #8a8a8a
+  );
+
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  box-shadow: 0 0 10px #2FE6FF;
+}
+
+main {
+  flex: 1;
+  padding: 30px;
+}
