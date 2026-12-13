@@ -1,5 +1,6 @@
 // install Electron //
 npm in it-y
 npm install electron
-
-npm start
+run: npm start
+npm install electron-builder--save-dev
+run: npx electron-builder
