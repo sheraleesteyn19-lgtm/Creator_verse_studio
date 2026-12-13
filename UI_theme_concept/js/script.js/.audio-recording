@@ -40,3 +40,19 @@ const audioURL =
 URL.createObjectURL(audioBlob);
 };
 } 
+
+// basic video capture //
+
+let videoStream;
+
+async function startVideo() {
+videoStream = await
+navigator.mediaDevices.getUserMedia({
+video: true,
+audio: true
+});
+
+const video =
+document.querySelector("#camera");
+video.srcObject = videoStream;
+}
