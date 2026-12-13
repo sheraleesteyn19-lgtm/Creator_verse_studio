@@ -4,3 +4,9 @@
 "scripts": {
   "start":"electron",
 } 
+"build": {
+  "appid":"Com.creatorverse.app",
+  "win": {
+    "target":"nsis"
+  }
+} 
