@@ -1,0 +1,422 @@
+// Core Metal palette //
+Element     Color Style
+Main Panels  - Gunmetal
+Buttons -    Brushed Chrome
+Highlights -   Rose Gold/Copper
+Accent Glow -    Neon Purple/Electric Blue
+Background -    Matte Black
+
+// Example Palette: //
+Gunmetal      #2A2A2E
+Chrome        #D9D9D9
+Rose Gold     #B76E79
+Copper        #B87333
+Midnight      #0F0F14
+Neon Blue     #2FE6FF
+
+// Mirror/Chrome Effects: //
+
+.chrome-button {
+  background: linear-gradient(
+    145deg,
+    #f5f5f5,
+    #c9c9c9,
+    #8a8a8a,
+    #e6e6e6
+  );
+  border-radius: 12px;
+  box-shadow:
+    inset 2px 2px 6px rgba(255,255,255,0.6),
+    inset -2px -2px 6px rgba(0,0,0,0.6);
+}
+
+// Example UI Style-Navigstion: //
+
+╔══════════════════════╗
+║  CREATORVERSE        ║
+║══════════════════════║
+║ 🎤 Recording Studio  ║
+║ 🎶 Practice Room     ║
+║ 🎬 Rehearsal Room    ║
+║ 🎧 DJ Booth          ║
+║ ✍ Script Portal      ║
+║ 🎨 Effects Lounge    ║
+║ 👤 Profile Suite     ║
+╚══════════════════════╝
+
+// Mixed Metal Gradientss: //
+
+/Titanium Blue/
+#2C3E50 → #4CA1AF
+
+/Chrome Silver/
+#ECECEC → #B9B9B9 → #F7F7F7
+
+/Rose Gold/
+#B76E79 → #E8B4B8 → #A35A64
+
+/Studio Gold/
+#C9A227 → #FFD700 → #A67C00
+
+/Neon Edge Lighting/
+
+Metal Panel
+╔══════════════╗
+║              ║
+║   CONTENT    ║
+║              ║
+╚══════════════╝
+    ✨ neon glow
+
+// Gradient Metals Palette: //
+/Chrome/
+linear-gradient(
+145deg,
+#F5F5F5,
+#CFCFCF,
+#8A8A8A,
+#F0F0F0
+)
+
+/Titanium/
+linear-gradient(
+145deg,
+#3A3D46,
+#5A5F6B,
+#1E1F26
+)
+
+/Rose Gold/
+linear-gradient(
+145deg,
+#B76E79,
+#E3A1AA,
+#8A4C55
+)
+
+// Glow Effects //
+/Neon Glow/
+box-shadow:
+0 0 10px rgba(47,230,255,0.6),
+0 0 20px rgba(47,230,255,0.4),
+0 0 40px rgba(47,230,255,0.2);
+
+/Panel Style/
+.panel {
+background: #1E1F26;
+border-radius: 18px;
+
+box-shadow:
+0 10px 30px rgba(0,0,0,0.7),
+inset 0 2px 4px rgba(255,255,255,0.1);
+}
+
+/Button Style/
+.chrome-btn{
+background: linear-gradient(145deg,#f1f1f1,#bdbdbd,#8a8a8a);
+border-radius:12px;
+
+box-shadow:
+inset 2px 2px 6px rgba(255,255,255,.5),
+inset -2px -2px 6px rgba(0,0,0,.7);
+}
+
+// Main Dashboard Style //
+ ---------------------------------------------------
+| Sidebar |        Main Hub Tiles                  |
+|         |                                        |
+|         |  Song Scripts   Recording Studio       |
+|         |                                        |
+|         |  Practice Room  Rehearsal Room         |
+|         |                                        |
+|         |  Effects Lounge DJ Booth               |
+|         |                                        |
+ ---------------------------------------------------
+| Profile | Projects | Tracks | Videos | Launch    |
+ --------------------------------------------------- 
+
+// Script Portal Layout //
+ ------------------------------------------
+| Script Type Tabs                        |
+| Song Scripts | Video Scripts            |
+ ------------------------------------------
+| Script Title                            |
+ ------------------------------------------
+| Editor Window                           |
+|                                         |
+| Verse / Chorus formatting               |
+|                                         |
+ ------------------------------------------
+| Save | Export | Send to Recording       |
+ ------------------------------------------ 
+
+// Recording Studio Layout //
+ --------------------------------------
+| Camera Preview                      |
+|                                     |
+|                                     |
+ --------------------------------------
+| Mic Input | Audio Levels | Timer    |
+ --------------------------------------
+| Record | Pause | Retake | Save      |
+ --------------------------------------
+| Background Selector                 |
+| Studio | City | Neon | Custom       |
+ -------------------------------------- 
+
+// Practice Room //
+ ----------------------------
+| Vocal Trainer              |
+| Pitch Graph                |
+ ----------------------------
+| Guitar Tuner               |
+ ----------------------------
+| Metronome | Tempo Trainer  |
+ ---------------------------- 
+
+// DJ Booth //
+ Deck A       Mixer       Deck B
+
+ [Track]      Crossfade   [Track]
+ BPM          EQ          BPM
+
+ Cue          FX          Cue 
+
+/Tech Stack/
+Three.js
+React Three Fiber
+WebGL 
+
+// Development Blue Print //
+CreatorVerse
+│
+├── frontend
+│   ├── dashboard
+│   ├── script-portal
+│   ├── recording-studio
+│   ├── practice-room
+│   ├── rehearsal-room
+│   ├── effects-lounge
+│   ├── dj-booth
+│   └── profile-suite
+│
+├── backend
+│   ├── auth
+│   ├── projects
+│   ├── audio-processing
+│   ├── video-processing
+│   └── AI-services
+│
+├── media-engine
+│   ├── audio
+│   ├── video
+│   ├── effects
+│   └── rendering
+│
+└── database 
+
+// Project Manager//
+Project
+ ├ script
+ ├ audio tracks
+ ├ video takes
+ ├ effects presets 
+
+// Creator AI Libraries //
+TensorFlow.js
+MediaPipe
+OpenAI API 
+
+// Rendering Tools //
+Three.js
+WebGL
+Canvas API 
+
+// Database Design //
+Users
+id
+name
+email
+avatar
+subscription
+created_at 
+
+// Projects //
+Projects
+id
+user_id
+title
+type
+created_at 
+
+// Scripts //
+Scripts
+id
+project_id
+type
+content
+last_edit 
+
+// Media Files //
+Media
+id
+project_id
+file_url
+type
+duration
+created_at 
+
+// Recording Studio System //
+/Audio/
+navigator.mediaDevices.getUserMedia({ audio: true })
+
+/Record With/
+MediaRecorder
+
+/Video Recording/
+navigator.mediaDevices.getUserMedia({
+ video: true,
+ audio: true
+}) 
+
+/Background Replacements Tools/
+MediaPipe Selfie Segmentation
+TensorFlow BodyPix 
+
+/Practice Room Tools/
+pitchfinder 
+
+/Metronome/
+Tone.js Transport 
+
+/Instrument Tuner/
+FFT audio analysis 
+
+/DJ Booth Tools/
+Deck A
+Deck B
+Mixer
+Effects Rack 
+
+/Booth Libraries/
+Tone.js
+WaveSurfer.js 
+
+/Effect Lounge Tools/
+Three.js
+Shader effects
+WebGL filters 
+
+/Audio Effects Tools/
+Tone.js
+WebAudio API 
+
+/Profile Suite/
+Projects
+Songs
+Videos
+Practice hours
+Mixes 
+
+/Interface Technologies/
+React Three Fiber
+Three.js
+Framer Motion 
+
+/Front-End Tech Stack/
+React
+Next.js
+TailwindCSS
+Three.js 
+
+/Back-End Tech Stack/
+Node.js
+Express
+Socket.IO 
+
+/Database/
+PostgreSQL
+Supabase 
+
+/Media Processing/
+FFmpeg
+WebRTC
+WebAudio API 
+
+/AI Features/
+TensorFlow.js
+MediaPipe
+OpenAI 
+
+// Production Folder Structure //
+creatorverse/
+│
+├── apps
+│   ├── web                # Main web app (React / Next.js)
+│   │   ├── public
+│   │   │   ├── images
+│   │   │   ├── icons
+│   │   │   └── backgrounds
+│   │   │
+│   │   ├── src
+│   │   │   ├── app
+│   │   │   ├── pages
+│   │   │   ├── layouts
+│   │   │   ├── routes
+│   │   │   └── main.tsx
+│   │   │
+│   │   ├── styles
+│   │   │   ├── theme.css
+│   │   │   ├── glow.css
+│   │   │   └── metals.css
+│   │   │
+│   │   └── hooks
+│   │       ├── useAudio.ts
+│   │       ├── useCamera.ts
+│   │       └── useRecorder.ts
+│
+├── packages
+│   ├── ui                 # shared UI components
+│   ├── media-engine
+│   │   ├── audio
+│   │   ├── video
+│   │   ├── filters
+│   │   └── mixer
+│   │
+│   ├── ai-engine
+│   │   ├── vocal-coach
+│   │   ├── lyrics-ai
+│   │   └── beat-generator
+│   │
+│   └── utils
+│       ├── helpers
+│       └── validators
+│
+├── services
+│   ├── auth
+│   ├── projects
+│   ├── recordings
+│   ├── scripts
+│   └── uploads
+│
+├── database
+│   ├── migrations
+│   ├── schema.sql
+│   └── seeds
+│
+├── server
+│   ├── api
+│   │   ├── auth
+│   │   ├── scripts
+│   │   ├── recordings
+│   │   └── media
+│   │
+│   ├── websocket
+│   │   └── realtime-collab
+│   │
+│   └── server.ts
+│
+└── docs
+    ├── architecture
+    ├── design-system
+    └── roadmap 
